@@ -46,13 +46,26 @@ body{
     display: flex;
     flex-direction: column;
     gap: 5px;
-    box-shadow: 0 0 30px rgb(255, 81, 0);
+    /* box-shadow: 0 0 30px rgb(255, 81, 0); */
     border-radius: 15px;
-    background: linear-gradient(to top left ,black,black) padding-box,
-    conic-gradient(from var(--rotate) ,black,rgb(34, 255, 0),black)border-box;
-    border: 5px solid rgba(255, 255, 255, 0);
-    animation: borderAnimate 10s ;
+    background: linear-gradient(black) padding-box,
+                conic-gradient(from var(--rotate) ,black,rgb(34, 255, 0),black)border-box;
+    border: 0px solid rgba(255, 255, 255, 0);
+    animation: borderAnimate 5s ;
     animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-play-state: paused;
+    transition: all 0.5s linear;
+    text-shadow: 0 0 0px rgb(187, 235, 161);
+    color: white;
+}
+
+.box:hover{
+    animation-play-state: running;
+    border-width: 5px;
+    box-shadow: 0 0 50px rgb(187, 235, 161);
+    color: rgb(133, 217, 133);
+    text-shadow: 0 0 10px rgb(187, 235, 161);
 }
 
 .box img{
